@@ -24,7 +24,7 @@ requests-file==1.5.1
 shodan==1.31.0
 six==1.16.0
 sqlite_utils
-setuptools==69.0.2
+setuptools==78.1.1
 starlette==0.27.0
 tldextract==5.1.1
 unidecode
