@@ -31,5 +31,5 @@ unidecode
 uvicorn==0.25.0
 urllib3==2.1.0
 watchdog==3.0.0
-wheel==0.42.0
+wheel==0.46.2
 XlsxWriter==3.1.9
