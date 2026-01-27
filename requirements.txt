@@ -16,7 +16,7 @@ iso639
 langid
 pandas
 platformdirs==4.1.0
-python-multipart==0.0.6
+python-multipart==0.0.22
 redis==5.0.1
 jq
 requests==2.31.0
